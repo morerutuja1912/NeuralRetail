@@ -1,0 +1,16 @@
+[project]
+name = "poetry add pandas numpy scikit-learn xgboost lightgbm prophet streamlit fastapi uvicorn mlflow shap matplotlib seaborn"
+version = "poetry add pandas numpy scikit-learn xgboost lightgbm prophet streamlit fastapi uvicorn mlflow shap matplotlib seaborn"
+description = "poetry add pandas numpy scikit-learn xgboost lightgbm prophet streamlit fastapi uvicorn mlflow shap matplotlib seaborn"
+authors = [
+    {name = "poetry add pandas numpy scikit-learn xgboost lightgbm prophet streamlit fastapi uvicorn mlflow shap matplotlib seaborn"}
+]
+license = "poetry add pandas numpy scikit-learn xgboost lightgbm prophet streamlit fastapi uvicorn mlflow shap matplotlib seaborn"
+requires-python = "poetry add pandas numpy scikit-learn xgboost lightgbm prophet streamlit fastapi uvicorn mlflow shap matplotlib seaborn"
+dependencies = [
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

@@ -1,0 +1,2 @@
+{"step": "ingestion", "input": "data/raw/data.csv", "output": "data/processed", "timestamp": "2026-04-06 13:43:27.486548"}
+{"step": "ingestion", "input": "data/raw/data.csv", "output": "data/processed", "timestamp": "2026-04-06 13:58:22.237274"}

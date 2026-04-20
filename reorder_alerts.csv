@@ -1,0 +1,2 @@
+sku,demand,stock,lead_time,holding_cost,supplier,ABC,XYZ,stockout_risk,dead_stock,safety_stock,reorder_flag,urgency
+SKU59,345,8,12,2.845877630564274,C,C,Z,True,False,11.342465753424658,True,3.3424657534246585

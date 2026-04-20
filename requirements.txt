@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pandas
+numpy
+streamlit
+plotly
+requests
+pytest
+ruff
+black

@@ -1,0 +1,21 @@
+replicaCount: 1
+
+image:
+  repository: fastapi-scorer
+  tag: latest
+  pullPolicy: Never # IMPORTANT for local
+
+service:
+  type: NodePort
+  port: 8000
+
+resources:
+  limits:
+    cpu: "500m"
+    memory: "512Mi"
+
+autoscaling:
+  enabled: true
+  minReplicas: 1
+  maxReplicas: 3
+  targetCPUUtilizationPercentage: 70
